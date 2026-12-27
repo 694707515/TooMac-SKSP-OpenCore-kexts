@@ -1,8 +1,8 @@
 {
-  "description": "SimpleKaruzi Support Package v2026.11.19，包含 OpenCorePkg 与 69 个 kext 产品（发布时最新）。",
-  "release_date": "2026-11-19",
-  "download_url": "https://github.com/694707515/SimpleKaruzi-SKSP-OpenCore-kexts/releases/download/v2026.11.19/SimpleKaruzi_SKSP_v2026.11.19.zip",
-  "version": "2026.11.19",
-  "size": 96954836,
-  "sha256": "20e9c9721e7fe99609533963bc6292b6d0bd9a3f8e40d3f00d1d6fe83730f7a7"
+  "description": "TooMac EFI Studio Kext 离线资源包 v2026.12.27，包含 OpenCorePkg 与 90 个产品目录、116 个 kext",
+  "release_date": "2026-12-27",
+  "download_url": "https://github.com/694707515/SimpleKaruzi-SKSP-OpenCore-kexts/releases/download/v2026.12.27/TooMac_Kexts_Offline_v2026.12.27.zip",
+  "version": "2026.12.27",
+  "size": 246062217,
+  "sha256": "00bc98b3ef4f6667ceb860370e030537572857e3510f355d498ec3de9f443b88"
 }
