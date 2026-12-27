@@ -1,8 +1,8 @@
 {
-  "description": "TooMac EFI Studio Kext 离线资源包 v2026.12.27，包含 OpenCorePkg 与 94 个产品目录、121 个 kext",
+  "description": "TooMac EFI Studio Kext 离线资源包 v2026.12.27，包含 OpenCorePkg 与 95 个产品目录、122 个 kext",
   "release_date": "2026-12-27",
   "download_url": "https://github.com/694707515/TooMac-SKSP-OpenCore-kexts/releases/download/v2026.12.27/TooMac_Kexts_Offline_v2026.12.27.zip",
   "version": "2026.12.27",
-  "size": 247941779,
-  "sha256": "63e7d0b612fae12416ebd00bd0efee84a13e867ea1fe917e10be9ef0bb813228"
+  "size": 247974132,
+  "sha256": "04ea042b2a5337a103d92a45905886a1180623f7f2019ab104b16a84e993bac4"
 }
